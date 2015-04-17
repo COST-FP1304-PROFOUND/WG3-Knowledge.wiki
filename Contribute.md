@@ -1,4 +1,3 @@
-
 ## Working with R Markdown 
 
 A general introduction to how to use R Markdown is here https://github.com/biometry/APES/blob/master/R/R60-Reporting.md
